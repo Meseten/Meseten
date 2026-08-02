@@ -1,6 +1,6 @@
 # Meseten (Reben)
 
-3rd-year Computer Science student, full-stack developer, and Linux enthusiast based in the Philippines. I build web applications, write systems-level code, and develop predictive machine learning models. I focus on building high-performance infrastructure, from database management to front-end architecture.
+4th-year Computer Science student, full-stack developer, and Linux enthusiast based in the Philippines. I build web applications, write systems-level code, and develop predictive machine learning models. I focus on building high-performance infrastructure, from database management to front-end architecture.
 
 ---
 
