@@ -1,14 +1,33 @@
-# Meseten (Reben)
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=32&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&height=80&lines=%24+whoami;Meseten+(Reben);Full-Stack+Developer;Linux+Enthusiast" alt="Typing SVG" />
+</div>
 
-4th-year Computer Science student, full-stack developer, and Linux enthusiast based in the Philippines. I build web applications, write systems-level code, and develop predictive machine learning models. I focus on building high-performance infrastructure, from database management to front-end architecture.
+<br/>
 
----
+```text
++-----------------------------------------------------------------------------+
+|  [ CHARACTER STATS ]                                                        |
+|                                                                             |
+|  > ALIAS      : Meseten (Reben)                                             |
+|  > CLASS      : 4th-Year Computer Science Student                           |
+|  > ROLE       : Full-Stack Developer & Systems Programmer                   |
+|  > BASE       : Philippines                                                 |
+|  > COMPANIONS : [Terminal Hacker] [Orbital Explorer] [Data Cartographer]    |
++-----------------------------------------------------------------------------+
+```
 
-### Tech Stack
+<div align="center">
+  <em>I build web applications, write systems-level code, and develop predictive machine learning models. I focus on building high-performance infrastructure, from database management to front-end architecture.</em>
+</div>
+
+<br/>
+
+### `// ARSENAL (Tech Stack)`
 
 **Languages**
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cython-000000?style=for-the-badge&logo=python&logoColor=F6D155" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
@@ -60,7 +79,7 @@
 
 ---
 
-### Projects
+### `// FOCUS (Projects)`
 
 * **[PASADA](https://github.com/Meseten/PASADA)** – A cross-platform desktop application engineered to streamline manual data entry and document processing for government operations. It features automated field-filling logic (e.g., dynamically generating the "Date Issued" and "Valid Until" fields when an SBN is modified). Built primarily in Python, it leverages Cython, C, and C++ for maximum execution speed, and relies on UDP/HTTP protocols for seamless local network synchronization.
 * **[Void Strike - Java Edition](https://github.com/CirJ9/ALFARERO-BAGUISI-BRAVO-DUAG-GARCIA-BSCS1B)** – A 2D arcade shooter inspired by Void Strike, built entirely from scratch using Java and Apache NetBeans. For this project, I programmed the core gameplay mechanics and logic, designed the user interface, and integrated all custom visual assets, sprite animations, and sound effects.
@@ -71,7 +90,7 @@
 
 ---
 
-### GitHub Metrics
+### `// SIGNAL (GitHub Metrics)`
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Meseten&theme=radical&no-frame=true&no-bg=true&margin-w=15&v=1" alt="GitHub Trophies" />
@@ -102,12 +121,27 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Meseten&theme=radical&hide_border=true&bg_color=141321" alt="Contribution Graph" width="100%" />
 </div>
 
+<br/>
+
+<!-- 
+  CINEMATIC SNAKE ANIMATION 
+  Note: This requires setting up the Platane/snk action in your .github/workflows directory 
+  so that it generates the SVGs to an 'output' branch.
+-->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Meseten/Meseten/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Meseten/Meseten/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Meseten/Meseten/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
 ---
 
-### Contact
+### `// COMMS (Contact)`
 
 * **Portfolio:** [ben4dev.vercel.app](https://ben4dev.vercel.app)
-* **Email:** [benjamesduag.edu@gmail.com](mailto:benjamesduag.edu@gmail.com) <!-- Update with your actual email -->
+* **Email:** [benjamesduag.edu@gmail.com](mailto:benjamesduag.edu@gmail.com)
 
 <div align="right">
   <img src="https://komarev.com/ghpvc/?username=Meseten&color=38B2AC&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
