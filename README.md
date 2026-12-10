@@ -50,7 +50,7 @@ Pantry in, a week of cookable meals out, priced against real palengke rates.
 - per-user cooldown and daily cap, claimed after validation → [`api/assistant/route.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/app/api/assistant/route.ts)
 - 20 Playwright specs, including the AI boundary → [`tests/e2e`](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
 
-[repo](https://github.com/Meseten/COSC105_ABBDMQ)
+[live](https://cocicoci.vercel.app) · [repo](https://github.com/Meseten/COSC105_ABBDMQ)
 
 </td>
 <td width="50%" valign="top">
@@ -196,7 +196,7 @@ The daily platform of a real water district: readings, billing, payments, ticket
 
 - **Portfolio, roles, education, certification** — [`ben-dev/src/data/resume.ts`](https://github.com/Meseten/ben-dev/blob/main/src/data/resume.ts), the single source of truth behind [ben4dev.vercel.app](https://ben4dev.vercel.app)
 - **krna** — [PyPI package page](https://pypi.org/project/krna/), [benchmarks](https://github.com/Meseten/KRNA/blob/main/krna/benchmarks.py), [changelog](https://github.com/Meseten/KRNA/blob/main/CHANGELOG.md)
-- **coci** — [repo](https://github.com/Meseten/COSC105_ABBDMQ), [SQL migrations](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/supabase/migrations), [e2e suite](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
+- **coci** — [live app](https://cocicoci.vercel.app), [repo](https://github.com/Meseten/COSC105_ABBDMQ), [SQL migrations](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/supabase/migrations), [e2e suite](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
 - **PASADA** — [repo](https://github.com/Meseten/PASADA), [docs folder](https://github.com/Meseten/PASADA/tree/main/docs)
 - **AGWA** — [repo](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR), [live site](https://agwa-wsinc.vercel.app)
 - **Volunteer work** — [BetterGov.ph](https://bettergov.ph), [LinkedIn](https://www.linkedin.com/in/ben-james-duag/)
