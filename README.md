@@ -146,7 +146,7 @@ The daily platform of a real water district: readings, billing, payments, ticket
 | Mar 2023 | IT Team Lead | CREOTEC Philippines |
 
 **Education** — BS Computer Science, Cavite State University – Naic, expected 2027.
-**Certification** — 2D Animation NC I, TESDA.
+**Certification** — 2D Animation NC II - COC 1, TESDA.
 
 ---
 
