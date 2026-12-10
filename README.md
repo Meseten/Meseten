@@ -1,68 +1,132 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Reben — systems and applications developer" width="100%" />
+  <img src="./assets/banner.svg" alt="Reben — AI-native full-stack developer" width="100%" />
 </div>
 
 <div align="center">
   <a href="https://ben4dev.vercel.app">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&width=700&lines=I+build+systems+that+hold+up+under+load.;Python+%C2%B7+TypeScript+%C2%B7+Rust+%C2%B7+Go+%C2%B7+Linux;Author+of+krna+on+PyPI;Local-first+software+for+real+offices" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&pause=1400&color=38BDF8&center=true&vCenter=true&width=760&lines=AI-native+full-stack+developer;I+ship+AI+features+that+survive+real+users;On-device+RAG+when+the+data+cannot+leave;Author+of+krna+on+PyPI" alt="Typing intro" />
   </a>
   <br/>
   <a href="https://ben4dev.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ben4dev.vercel.app-0B1220?style=flat-square&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
   <a href="https://pypi.org/project/krna/"><img src="https://img.shields.io/pypi/v/krna?style=flat-square&logo=pypi&logoColor=white&label=krna" alt="krna on PyPI" /></a>
   <a href="mailto:benjamesduag.edu@gmail.com"><img src="https://img.shields.io/badge/Email-b0b8c4?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/ben-james-duag/"><img src="https://img.shields.io/badge/LinkedIn-b0b8c4?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://komarev.com/ghpvc/?username=Meseten&style=flat-square&color=38BDF8&label=profile+views" alt="Profile views" />
 </div>
 
 ---
 
-I build software end to end: web applications, systems-level code, and optimization models. I care about the parts most people skip — data layers that stay fast, clean architecture, and performance that holds up under real load.
+I build AI-native products end to end: the interface, the API, the data layer, and the model in the middle. I care about the part most AI demos skip — what happens when the key leaks, the model is retired, the network is gone, or a user types nonsense to burn your quota.
 
-Right now I am a 4th-year Computer Science student at Cavite State University – Naic, shipping tools that local government offices and small businesses actually use.
+I ship them for real offices: a water district, a municipal franchise unit, a public market budget.
 
 ```yaml
+role:      AI-native full-stack developer
 name:      Ben James Duag
-handle:    Meseten
-role:      Full-stack & systems developer
 based:     Cavite, Philippines  (UTC+8)
-stack:     Python · TypeScript · Rust · Go · Java · C/C++ · SQL
-focus:     local-first apps, performance, applied ML
-learning:  distributed systems, Rust internals, inference at the edge
-open_to:   internships, freelance builds, open-source collabs
+builds:    TypeScript · Python · Rust · Kotlin · SQL
+models:    Gemini · Groq · Llama 3 · Mistral · TensorFlow Lite
+focus:     local-first apps, retrieval, budget-aware inference
+status:    BS Computer Science, Cavite State University – Naic (2027)
 ```
 
 ---
 
-## Featured work
+## Signature work
 
-### `krna` — a published optimization framework
-A gradient-free, swarm-style optimizer on PyPI, inspired by the growth of running bamboo. It alternates wide exploration (Lévy flights) with focused exploitation (finite-difference gradients), then keeps the swarm alive with sympodial clamping and culm-abortion pruning. It plugs into scikit-learn hyperparameter tuning.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`pip install krna` · Python · CI-tested · [source](https://github.com/Meseten/KRNA) · [package](https://pypi.org/project/krna/)
+**coci — AI meal planner**
+`Next.js · Gemini · Supabase`
 
-### PASADA — municipal tricycle franchise registry
-A digital ledger for Motorized Tricycle Operator's Permits in Philippine LGUs. It tracks every franchise slot on every TODA line from application to renewal, flags non-renewal, issues certificates, and keeps several office computers in sync with no server. Python core with Cython, C and C++ hot paths.
+Pantry in, a week of cookable meals out, priced against real palengke rates. Three-model fallback chain, JSON schema output, server-only key, and a deterministic gate that rejects mash and prompt injection *before* a single token is spent.
 
-[source](https://github.com/Meseten/PASADA)
+10 SQL migrations · 20 Playwright specs · PWA with push.
 
-### coci — AI meal planner for a real budget
-Pantry in, week of meals out. Google Gemini drafts the plan and the shopping list while the API key stays on the server. Mobile-first UI, offline shelf, Supabase sync for signed-in users, and an input gate that refuses non-food prompts before spending a model call.
+[repo](https://github.com/Meseten/COSC105_ABBDMQ)
 
-[source](https://github.com/Meseten/COSC105_ABBDMQ)
+</td>
+<td width="50%" valign="top">
 
-### AGWA Water Services — billing, payments, forecasting
-Utility management for a local water district: accounts, readings, billing, a Stripe payment flow, and regression models that forecast consumption.
+**krna — published optimizer**
+`Python · NumPy · scikit-learn`
 
-[source](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR)
+A gradient-free swarm algorithm on PyPI. Lévy-flight exploration, finite-difference exploitation, and a scikit-learn tuner. Benchmarks with Wilcoxon tests, ablation switches, and a multi-objective variant.
 
-### ben4dev — portfolio
-Next.js App Router, TypeScript, Tailwind and Framer Motion. A terminal boot sequence, a macOS-style dock, and live PyPI and GitHub data revalidated hourly.
+`pip install krna` · [source](https://github.com/Meseten/KRNA) · [package](https://pypi.org/project/krna/)
 
-[live](https://ben4dev.vercel.app) · [source](https://github.com/Meseten/ben-dev)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-### SchedUltimaPro — CPU scheduling, visualised
-TypeScript implementation of the classic OS scheduling algorithms with wait, turnaround and response times computed per process, side by side.
+**PASADA — franchise registry**
+`Tauri 2 · Rust · FastAPI · SQLite`
 
-[source](https://github.com/Meseten/cpu-scheduler)
+A desktop app for a municipal office with no reliable internet. Rust shell, Python sidecar, SQLite, certificates printed to PDF, and LAN sync over UDP broadcast so several clerks share one dataset without a server.
+
+[repo](https://github.com/Meseten/PASADA)
+
+</td>
+<td width="50%" valign="top">
+
+**AGWA Water Services**
+`React · Firebase · Stripe · Groq`
+
+The daily platform of a real water district: readings, billing, online payments, tickets, and an assistant that answers routine questions. Demand forecasting with random forest and multivariate regression.
+
+[live](https://agwa-wsinc.vercel.app) · [repo](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More builds</b> — local RAG, on-device gallery search, network design, quality evaluation</summary>
+
+<br/>
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| **Local RAG for ordinances** | Answers questions over municipal documents with nothing leaving the machine. Retrieval and generation are separate layers, so the model swaps without touching retrieval. | Llama 3 8B, Mistral, Ollama, Python |
+| **Gallry** | Android gallery with swipe triage, TFLite embeddings indexed at idle time, and local retrieval-augmented search. Works in airplane mode. | Kotlin, Room, TensorFlow Lite |
+| **OS Scheduler Ultima** | 11 CPU scheduling algorithms racing on one workload, with Gantt charts, per-process metrics and a decision log. | Next.js, TypeScript |
+| **ARIA** | Enterprise network in Cisco Packet Tracer: VLANs per department, OSPF core, ACLs, and failure tests. | Packet Tracer, OSPF |
+| **ISO/IEC Evaluator** | A scored review process across the eight ISO/IEC 25010 quality characteristics, with evidence per finding. | QA, documentation |
+| **NextQue** | Queue management for government offices that keeps issuing tickets with the network down. | Java, SQLite |
+
+</details>
+
+---
+
+## How I build with AI
+
+| Risk | What I do about it |
+| --- | --- |
+| **Key leaks** | Keys stay on the server. The browser calls my route, never the provider. Uploads and URL fetching stay out of the model path. |
+| **Wasted spend** | A deterministic gate runs first: mash, non-food text, injection and off-topic requests are refused before a quota slot or a model call. |
+| **Model retirements** | A fallback chain tries lite lanes first, then the heavy lane, and skips a model the moment the provider reports it retired. |
+| **Unparseable output** | Structured output with a response schema, then a validator. A code fence is cleaned, a wrong shape is rejected. |
+| **Runaway usage** | Per-user cooldown and daily caps claimed only after validation, so a bad request costs nothing. |
+| **Sensitive data** | Local models when the documents cannot leave: Ollama for ordinances, TensorFlow Lite on the phone for photos. |
+| **Trust** | Failure paths are tested, not assumed. Playwright specs cover quota, auth, injection and the server boundary. |
+
+---
+
+## Track record
+
+| When | Role | Where |
+| --- | --- | --- |
+| Jul 2026 | Intern — MTOP records and franchise intake | Tricycle Franchise Regulatory Unit, Municipality of Naic |
+| Nov 2025 – now | Amplifier, volunteer | [BetterGov.ph](https://bettergov.ph) — open-source civic tech |
+| Nov – Dec 2025 | Support Staff Intern (GIP) | Department of Labor and Employment |
+| Mar 2023 | IT Team Lead | CREOTEC Philippines |
+| 2022 – now | Advocate | #MentalHealthPH · PAHRA · Pinas Forward |
+
+**Education** — BS Computer Science, Cavite State University – Naic, expected 2027.
+**Certification** — 2D Animation NC I, TESDA.
 
 ---
 
@@ -70,17 +134,17 @@ TypeScript implementation of the classic OS scheduling algorithms with wait, tur
 
 <div align="center">
 
-**Languages**<br/>
-<img src="https://skillicons.dev/icons?i=python,ts,js,rust,go,java,cpp,c,cs" alt="languages" />
+**Product**<br/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,prisma,html,css" alt="product stack" />
 
-**Web & app**<br/>
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,express,prisma,html,css" alt="web" />
+**AI & data**<br/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,numpy,postgres,sqlite,supabase,firebase" alt="ai and data stack" />
 
-**Data & infra**<br/>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,docker,git,github,linux,ubuntu,debian,bash" alt="data and infra" />
+**Systems & platforms**<br/>
+<img src="https://skillicons.dev/icons?i=rust,tauri,java,kotlin,androidstudio,docker,linux,bash,git,github" alt="systems stack" />
 
 **Tools**<br/>
-<img src="https://skillicons.dev/icons?i=vscode,vercel,godot,netbeans,figma" alt="tools" />
+<img src="https://skillicons.dev/icons?i=vscode,vercel,godot,figma,postman" alt="tools" />
 
 </div>
 
@@ -102,13 +166,13 @@ TypeScript implementation of the classic OS scheduling algorithms with wait, tur
   <img src="https://raw.githubusercontent.com/Meseten/Meseten/output/github-snake.svg" alt="Contribution snake" width="100%" />
 </picture>
 
-<sub>Every card above reads public GitHub data and refreshes on its own.</sub>
+<sub>Every card reads public GitHub data and refreshes on its own.</sub>
 
 ---
 
 <div align="center">
 
-**Building something that needs to be fast, or need a developer who ships?**<br/>
-[ben4dev.vercel.app](https://ben4dev.vercel.app) · [benjamesduag.edu@gmail.com](mailto:benjamesduag.edu@gmail.com)
+**Need an AI feature that holds up in production, or a developer who ships the whole thing?**<br/>
+[ben4dev.vercel.app](https://ben4dev.vercel.app) · [benjamesduag.edu@gmail.com](mailto:benjamesduag.edu@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ben-james-duag/)
 
 </div>

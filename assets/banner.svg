@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Reben — systems and applications developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Reben — AI-native full-stack developer">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0A1018"/>
-      <stop offset="0.55" stop-color="#0B1522"/>
-      <stop offset="1" stop-color="#0A0F16"/>
+      <stop offset="0" stop-color="#070C13"/>
+      <stop offset="0.55" stop-color="#0A1420"/>
+      <stop offset="1" stop-color="#080D14"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="1" x2="1" y2="0">
       <stop offset="0" stop-color="#22D3EE"/>
       <stop offset="0.5" stop-color="#38BDF8"/>
-      <stop offset="1" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#A78BFA"/>
     </linearGradient>
-    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="culm" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#22D3EE" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0.03"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.22"/>
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.20"/>
       <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
@@ -27,28 +27,36 @@
   <rect width="1200" height="320" fill="url(#grid)"/>
   <ellipse cx="1010" cy="150" rx="330" ry="240" fill="url(#glow)"/>
 
-  <!-- corner marks -->
   <path d="M0 0h120M0 0v70" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
   <path d="M1200 320h-120M1200 320v-70" fill="none" stroke="url(#accent)" stroke-opacity="0.45" stroke-width="2"/>
 
-  <!-- bamboo culms (KRNA / SKROA motif) -->
-  <g opacity="0.9">
-    <rect x="938" y="52" width="16" height="216" rx="8" fill="url(#fade)"/>
-    <rect x="962" y="96" width="16" height="172" rx="8" fill="url(#fade)"/>
-    <rect x="986" y="34" width="16" height="234" rx="8" fill="url(#fade)"/>
-    <rect x="1010" y="80" width="16" height="188" rx="8" fill="url(#fade)"/>
-    <rect x="1034" y="118" width="16" height="150" rx="8" fill="url(#fade)"/>
-    <rect x="1058" y="66" width="16" height="202" rx="8" fill="url(#fade)"/>
+  <!-- bamboo culms: the KRNA / SKROA motif -->
+  <g>
+    <rect x="938" y="52" width="16" height="216" rx="8" fill="url(#culm)"/>
+    <rect x="962" y="96" width="16" height="172" rx="8" fill="url(#culm)"/>
+    <rect x="986" y="34" width="16" height="234" rx="8" fill="url(#culm)"/>
+    <rect x="1010" y="80" width="16" height="188" rx="8" fill="url(#culm)"/>
+    <rect x="1034" y="118" width="16" height="150" rx="8" fill="url(#culm)"/>
+    <rect x="1058" y="66" width="16" height="202" rx="8" fill="url(#culm)"/>
   </g>
-  <g stroke="#0A1018" stroke-width="6" opacity="0.85">
+  <g stroke="#070C13" stroke-width="6" opacity="0.85">
     <path d="M938 120h16M938 190h16M986 100h16M986 178h16M1010 150h16M1058 132h16M1058 206h16M962 168h16"/>
   </g>
+  <!-- signal dots: models wired into the product -->
+  <g fill="#38BDF8">
+    <circle cx="1098" cy="76" r="4"/>
+    <circle cx="1118" cy="112" r="3" opacity="0.7"/>
+    <circle cx="1098" cy="150" r="4"/>
+    <circle cx="1118" cy="188" r="3" opacity="0.7"/>
+    <circle cx="1098" cy="224" r="4"/>
+  </g>
+  <path d="M1074 76h20M1074 150h20M1074 224h20" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2"/>
 
-  <text x="64" y="96" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4.5">SYSTEMS &amp; APPLICATIONS DEVELOPER</text>
+  <text x="64" y="96" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4.5">AI-NATIVE FULL-STACK DEVELOPER</text>
 
   <text x="62" y="188" fill="#F8FAFC" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="84" font-weight="700" letter-spacing="2">REBEN</text>
-  <text x="66" y="232" fill="#94A3B8" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0.4">4th-year Computer Science · Cavite, Philippines</text>
+  <text x="66" y="232" fill="#94A3B8" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" letter-spacing="0.4">Computer Science · Cavite, Philippines · building since 2021</text>
 
   <rect x="66" y="258" width="64" height="2" fill="url(#accent)"/>
-  <text x="146" y="266" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">python · typescript · rust · go · linux</text>
+  <text x="146" y="266" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.5">typescript · python · rust · kotlin · sql</text>
 </svg>
