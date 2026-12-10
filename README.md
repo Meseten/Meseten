@@ -30,7 +30,7 @@ focus:     local-first apps, retrieval, budget-aware inference
 status:    BS Computer Science, Cavite State University – Naic (2027)
 ```
 
-<sub>Numbers below are countable in the linked code: **1** package on PyPI · **11** scheduling algorithms · **10** SQL migrations · **20** end-to-end specs · **6** production systems.</sub>
+<sub>Count each number in the linked files: **1** package on PyPI · **11** algorithms in one file · **28** SQL migrations · **19** end-to-end specs.</sub>
 
 ---
 
@@ -48,7 +48,7 @@ Pantry in, a week of cookable meals out, priced against real palengke rates.
 - a gate that refuses mash, non-food text and prompt injection **before** a quota slot or a token is spent → [`ai-input.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/ai-input.ts)
 - three-model fallback chain, structured JSON, server-only key → [`gemini.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/gemini.ts)
 - per-user cooldown and daily cap, claimed after validation → [`api/assistant/route.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/app/api/assistant/route.ts)
-- 20 Playwright specs, including the AI boundary → [`tests/e2e`](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
+- 19 Playwright specs, including the AI boundary → [`tests/e2e`](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
 
 [live](https://cocicoci.vercel.app) · [repo](https://github.com/Meseten/COSC105_ABBDMQ)
 
@@ -159,7 +159,7 @@ The daily platform of a real water district: readings, billing, payments, ticket
 <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,express,prisma,html,css" alt="product stack" />
 
 **AI & data**<br/>
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,numpy,postgres,sqlite,supabase,firebase" alt="ai and data stack" />
+<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,numpy,postgres,sqlite,supabase,firebase" alt="ai and data stack" />
 
 **Systems & platforms**<br/>
 <img src="https://skillicons.dev/icons?i=rust,tauri,java,kotlin,androidstudio,docker,linux,bash,git,github" alt="systems stack" />
