@@ -30,6 +30,8 @@ focus:     local-first apps, retrieval, budget-aware inference
 status:    BS Computer Science, Cavite State University – Naic (2027)
 ```
 
+<sub>Numbers below are countable in the linked code: **1** package on PyPI · **11** scheduling algorithms · **10** SQL migrations · **20** end-to-end specs · **6** production systems.</sub>
+
 ---
 
 ## Signature work
@@ -38,44 +40,61 @@ status:    BS Computer Science, Cavite State University – Naic (2027)
 <tr>
 <td width="50%" valign="top">
 
-**coci — AI meal planner**
+**coci — AI meal planner**<br/>
 `Next.js · Gemini · Supabase`
 
-Pantry in, a week of cookable meals out, priced against real palengke rates. Three-model fallback chain, JSON schema output, server-only key, and a deterministic gate that rejects mash and prompt injection *before* a single token is spent.
+Pantry in, a week of cookable meals out, priced against real palengke rates.
 
-10 SQL migrations · 20 Playwright specs · PWA with push.
+- a gate that refuses mash, non-food text and prompt injection **before** a quota slot or a token is spent → [`ai-input.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/ai-input.ts)
+- three-model fallback chain, structured JSON, server-only key → [`gemini.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/gemini.ts)
+- per-user cooldown and daily cap, claimed after validation → [`api/assistant/route.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/app/api/assistant/route.ts)
+- 20 Playwright specs, including the AI boundary → [`tests/e2e`](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
 
 [repo](https://github.com/Meseten/COSC105_ABBDMQ)
 
 </td>
 <td width="50%" valign="top">
 
-**krna — published optimizer**
+**krna — published optimizer**<br/>
 `Python · NumPy · scikit-learn`
 
-A gradient-free swarm algorithm on PyPI. Lévy-flight exploration, finite-difference exploitation, and a scikit-learn tuner. Benchmarks with Wilcoxon tests, ablation switches, and a multi-objective variant.
+A gradient-free swarm algorithm on PyPI, modeled on how running bamboo spreads.
 
-`pip install krna` · [source](https://github.com/Meseten/KRNA) · [package](https://pypi.org/project/krna/)
+- exploration by Lévy flight, exploitation by finite-difference gradients → [`skroa.py`](https://github.com/Meseten/KRNA/blob/main/krna/skroa.py)
+- swarm repair operators: sympodial clamping, culm abortion → [`operators.py`](https://github.com/Meseten/KRNA/blob/main/krna/operators.py)
+- benchmarks with Wilcoxon tests, multi-objective variant, scikit-learn tuner → [`benchmarks.py`](https://github.com/Meseten/KRNA/blob/main/krna/benchmarks.py) · [`ml_tuning.py`](https://github.com/Meseten/KRNA/blob/main/krna/ml_tuning.py)
+- the algorithm, written out → [`SKROA.md`](https://github.com/Meseten/KRNA/blob/main/algorithms/SKROA.md)
+
+[package](https://pypi.org/project/krna/) · [repo](https://github.com/Meseten/KRNA)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-**PASADA — franchise registry**
+**PASADA — franchise registry**<br/>
 `Tauri 2 · Rust · FastAPI · SQLite`
 
-A desktop app for a municipal office with no reliable internet. Rust shell, Python sidecar, SQLite, certificates printed to PDF, and LAN sync over UDP broadcast so several clerks share one dataset without a server.
+A desktop app for a municipal office with no reliable internet.
+
+- Rust shell with updater, single-instance lock and a supervised sidecar → [`Cargo.toml`](https://github.com/Meseten/PASADA/blob/main/frontend/src-tauri/Cargo.toml)
+- peers found by UDP broadcast, records pulled over LAN, no server → [`sync_engine.py`](https://github.com/Meseten/PASADA/blob/main/backend/sync_engine.py) · [protocol](https://github.com/Meseten/PASADA/blob/main/docs/SYNC_PROTOCOL.md)
+- a model card for the document layer → [`ML_MODEL_CARD.md`](https://github.com/Meseten/PASADA/blob/main/docs/ML_MODEL_CARD.md)
+- its own security review → [`SECURITY_PENTEST.md`](https://github.com/Meseten/PASADA/blob/main/docs/SECURITY_PENTEST.md)
 
 [repo](https://github.com/Meseten/PASADA)
 
 </td>
 <td width="50%" valign="top">
 
-**AGWA Water Services**
+**AGWA Water Services**<br/>
 `React · Firebase · Stripe · Groq`
 
-The daily platform of a real water district: readings, billing, online payments, tickets, and an assistant that answers routine questions. Demand forecasting with random forest and multivariate regression.
+The daily platform of a real water district: readings, billing, payments, tickets.
+
+- assistant for routine questions → [`deepseekService.js`](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR/blob/main/src/services/deepseekService.js)
+- signed webhook, then a server-side verify before a bill is marked paid → [`stripeWebhook.js`](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR/blob/main/api/stripeWebhook.js)
+- demand forecasting on random forest and multivariate regression → [`DemandForecastingSection.jsx`](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR/blob/main/src/features/admin/DemandForecastingSection.jsx)
 
 [live](https://agwa-wsinc.vercel.app) · [repo](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR)
 
@@ -92,10 +111,12 @@ The daily platform of a real water district: readings, billing, online payments,
 | --- | --- | --- |
 | **Local RAG for ordinances** | Answers questions over municipal documents with nothing leaving the machine. Retrieval and generation are separate layers, so the model swaps without touching retrieval. | Llama 3 8B, Mistral, Ollama, Python |
 | **Gallry** | Android gallery with swipe triage, TFLite embeddings indexed at idle time, and local retrieval-augmented search. Works in airplane mode. | Kotlin, Room, TensorFlow Lite |
-| **OS Scheduler Ultima** | 11 CPU scheduling algorithms racing on one workload, with Gantt charts, per-process metrics and a decision log. | Next.js, TypeScript |
+| **[OS Scheduler Ultima](https://schedultima.vercel.app)** | 11 CPU scheduling algorithms racing on one workload, with Gantt charts, per-process metrics and a decision log → [`scheduler.ts`](https://github.com/Meseten/cpu-scheduler/blob/main/app/utils/scheduler.ts) | Next.js, TypeScript |
 | **ARIA** | Enterprise network in Cisco Packet Tracer: VLANs per department, OSPF core, ACLs, and failure tests. | Packet Tracer, OSPF |
-| **ISO/IEC Evaluator** | A scored review process across the eight ISO/IEC 25010 quality characteristics, with evidence per finding. | QA, documentation |
-| **NextQue** | Queue management for government offices that keeps issuing tickets with the network down. | Java, SQLite |
+| **ISO/IEC Evaluator** | A scored review across the eight ISO/IEC 25010 quality characteristics, with evidence per finding. | QA, documentation |
+| **[NextQue](https://github.com/Meseten/NextQue3.0)** | Queue management for government offices that keeps issuing tickets with the network down. | Java, SQLite |
+
+<sub>Local RAG and Gallry are private. Ask and I will walk you through them.</sub>
 
 </details>
 
@@ -103,15 +124,15 @@ The daily platform of a real water district: readings, billing, online payments,
 
 ## How I build with AI
 
-| Risk | What I do about it |
-| --- | --- |
-| **Key leaks** | Keys stay on the server. The browser calls my route, never the provider. Uploads and URL fetching stay out of the model path. |
-| **Wasted spend** | A deterministic gate runs first: mash, non-food text, injection and off-topic requests are refused before a quota slot or a model call. |
-| **Model retirements** | A fallback chain tries lite lanes first, then the heavy lane, and skips a model the moment the provider reports it retired. |
-| **Unparseable output** | Structured output with a response schema, then a validator. A code fence is cleaned, a wrong shape is rejected. |
-| **Runaway usage** | Per-user cooldown and daily caps claimed only after validation, so a bad request costs nothing. |
-| **Sensitive data** | Local models when the documents cannot leave: Ollama for ordinances, TensorFlow Lite on the phone for photos. |
-| **Trust** | Failure paths are tested, not assumed. Playwright specs cover quota, auth, injection and the server boundary. |
+| Risk | What I do about it | Where |
+| --- | --- | --- |
+| **Key leaks** | Keys stay on the server. The browser calls my route, never the provider. | [`api/assistant`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/app/api/assistant/route.ts) |
+| **Wasted spend** | A deterministic gate runs first, so a bad request costs nothing. | [`ai-input.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/ai-input.ts) |
+| **Retired models** | A fallback chain tries lite lanes first, then skips a model the provider retires. | [`gemini.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/gemini.ts) |
+| **Unparseable output** | A response schema, then a validator. A code fence is cleaned, a wrong shape is rejected. | [`types.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/src/lib/types.ts) |
+| **Runaway usage** | Cooldown and daily caps are claimed only after validation. | [`ai-quota.spec.ts`](https://github.com/Meseten/COSC105_ABBDMQ/blob/main/tests/e2e/ai-quota.spec.ts) |
+| **Sensitive data** | Local models when documents cannot leave: Ollama for ordinances, TensorFlow Lite on the phone. | private, ask me |
+| **Money in motion** | A signed webhook and a second server-side check before a bill is marked paid. | [`stripeWebhook.js`](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR/blob/main/api/stripeWebhook.js) |
 
 ---
 
@@ -166,7 +187,21 @@ The daily platform of a real water district: readings, billing, online payments,
   <img src="https://raw.githubusercontent.com/Meseten/Meseten/output/github-snake.svg" alt="Contribution snake" width="100%" />
 </picture>
 
-<sub>Every card reads public GitHub data and refreshes on its own.</sub>
+---
+
+<details>
+<summary><b>Sources</b> — where every claim above comes from</summary>
+
+<br/>
+
+- **Portfolio, roles, education, certification** — [`ben-dev/src/data/resume.ts`](https://github.com/Meseten/ben-dev/blob/main/src/data/resume.ts), the single source of truth behind [ben4dev.vercel.app](https://ben4dev.vercel.app)
+- **krna** — [PyPI package page](https://pypi.org/project/krna/), [benchmarks](https://github.com/Meseten/KRNA/blob/main/krna/benchmarks.py), [changelog](https://github.com/Meseten/KRNA/blob/main/CHANGELOG.md)
+- **coci** — [repo](https://github.com/Meseten/COSC105_ABBDMQ), [SQL migrations](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/supabase/migrations), [e2e suite](https://github.com/Meseten/COSC105_ABBDMQ/tree/main/tests/e2e)
+- **PASADA** — [repo](https://github.com/Meseten/PASADA), [docs folder](https://github.com/Meseten/PASADA/tree/main/docs)
+- **AGWA** — [repo](https://github.com/Meseten/AGWA-Water-Services-Inc.-DPR), [live site](https://agwa-wsinc.vercel.app)
+- **Volunteer work** — [BetterGov.ph](https://bettergov.ph), [LinkedIn](https://www.linkedin.com/in/ben-james-duag/)
+
+</details>
 
 ---
 
