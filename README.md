@@ -97,7 +97,12 @@ TypeScript implementation of the classic OS scheduling algorithms with wait, tur
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Meseten&theme=github_dark" alt="Languages by repo" />
 </div>
 
-<sub>Numbers update on their own. Cards are generated from public GitHub data.</sub>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Meseten/Meseten/output/github-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Meseten/Meseten/output/github-snake.svg" alt="Contribution snake" width="100%" />
+</picture>
+
+<sub>Every card above reads public GitHub data and refreshes on its own.</sub>
 
 ---
 
